@@ -1,4 +1,6 @@
 # gekkoga
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/gekkoga.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/gekkoga`.
+
 Genetic Algorithm for solving optimization of trading strategies using Gekko
 ## Installation
     node >= 7.x.x required!
